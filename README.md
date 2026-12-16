@@ -18,7 +18,7 @@ npm run setup   # the env files, the database, its migrations, the sample conten
 npm run dev     # the CMS at http://localhost:4100 and the site at http://localhost:3000
 ```
 
-`npm run dev` prints a link, `No one has an account yet. Make the first at http://localhost:4100/admin/#/setup/…`. Open it, choose your name, email and password, and you're in the admin. The site at http://localhost:3000 already shows the sample content.
+`npm run dev` prints a link, `No one has an account yet. Make the first at http://localhost:4100/admin/#/setup/…`. Open it, choose your name, email and password, and you're in the admin, as its Admin. Invite the rest of your team from Users, with the [roles](https://github.com/WeAreSorlo/cms/blob/main/docs/roles.md) that say what each can do. The site at http://localhost:3000 already shows the sample content.
 
 - **Your own Postgres:** copy `cms/.env.example` to `cms/.env` and point its `DATABASE_URL` at yours before `npm run setup`, which keeps a `cms/.env` that's there and creates the database if it's missing. `DATABASE_URL` in the environment works too, but then every command needs it.
 - **Running setup again** leaves a site that has content as it is, since the samples only go into a site with none, and makes any key `web/.env.local` is missing. To start over, drop the database, or run `docker compose down -v` to remove the volume of `npm run db`, then `npm run db` and `npm run setup` again, which makes the keys afresh.
