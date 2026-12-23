@@ -21,13 +21,13 @@
   },
   "devDependencies": {
     "@trivago/prettier-plugin-sort-imports": "^6.0.2",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "@types/pg": "^8.23.1",
-    "concurrently": "^10.0.7",
-    "eslint": "^10.14.0",
-    "eslint-config-next": "^16.4.6",
+    "concurrently": "^10.1.0",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.2",
     "pg": "^8.23.1",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.3",
     "typescript": "^5.9.3"
   },
   "overrides": {
